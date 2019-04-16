@@ -1,0 +1,1 @@
+Thank you for showing interest in PrizeArena!
